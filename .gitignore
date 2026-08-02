@@ -1,0 +1,6 @@
+# Python virtual environments or system caches
+__pycache__/
+*.pyc
+
+# Local image processing validation outputs
+pre_processed_output.png
